@@ -2,18 +2,22 @@
 ## #1: 
 <img src="https://github.com/esherman95/SEC-250/blob/main/Assignment%20Images/Assignment-1.2%231.png" alt="Alt Text" width="300" height="450">
 
-
+In the first question, the goal was to find the email of the influencer. It was in her Instagram bio.
 ## #2:
 <img src="https://github.com/esherman95/SEC-250/blob/main/Assignment%20Images/Assignment-1.2%232.png" alt="Alt Text" width="300" height="450">
 
+In the second question, the goal was to identify suspicious parts of emails the influencer has been getting. Option A was suspicious because it is telling the victim to act quick so they don't have enough time to judge if it makes sense. Option B is suspicious because it is asking for very personal information. Option C is suspicious because anyone can claim a domain with a company's name. Finally, Option D is suspicious because big companies always address people by something specific to make them feel valued
 ## #3:
 <img src="https://github.com/esherman95/SEC-250/blob/main/Assignment%20Images/Assignment-1.2%233.png" alt="Alt Text" width="300" height="450">
 
+Question 3 was about the influencer getting certain questions on Instagram. The tactic is Social Engineering because they are exploiting her trust in her fans to gain certain information.
 ## #4
-<img src="https://github.com/esherman95/SEC-250/blob/main/Assignment%20Images/Assignment-1.2%234.png" alt="Alt Text" width="576" height="380">
+<img src="https://github.com/esherman95/SEC-250/blob/main/Assignment%20Images/Assignment-1.2%234a.png" alt="Alt Text" width="576" height="600">
 
+In question 4, the question asks what security measure helped the attacker not get into the infuencer's phone. It was multi-factor authentication(MFA) because it needed her password or security questions, which are both something she knows, but it also requires a code from her phone, which is something she has. 
 ## #5
 <img src="https://github.com/esherman95/SEC-250/blob/main/Assignment%20Images/Assignment-1.2%235.png" alt="Alt Text" width="300" height="250">
+
 
 ## #6: 
 <img src="https://github.com/esherman95/SEC-250/blob/main/Assignment%20Images/Assignment-1.2%236.png" alt="Alt Text" width="300" height="450">
