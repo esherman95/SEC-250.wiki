@@ -1,2 +1,2 @@
 # Questions
-## #1: ![alt](https://github.com/esherman95/SEC-250/blob/main/Screenshot_20260201_135316.png)
+## #1: <img src="https://github.com/esherman95/SEC-250/blob/main/Screenshot_20260201_135316.png" alt="Alt Text" width="300" height="200">
