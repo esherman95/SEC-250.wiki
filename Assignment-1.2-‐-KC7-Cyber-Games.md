@@ -64,7 +64,7 @@ In question 15, the query is set to look for domains on that IP. There are three
 
 In question 18, All we have to do is a reverse image search in google and we can find out where she lives.
 ## #20
-<img src="https://github.com/esherman95/SEC-250/blob/main/Assignment%20Images/Assignment-1.2%2317.png" alt="Alt Text" width="300" height="500">
+<img src="https://github.com/esherman95/SEC-250/blob/main/Assignment%20Images/Assignment-1.2%2317.png" alt="Alt Text" width="300" height="400">
 
 In question 20, it is learned that people should never re-use passwords because if they do, someone can get into more of their stuff.
 # Takeaways
