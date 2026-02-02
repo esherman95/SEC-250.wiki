@@ -41,8 +41,8 @@ The influencer thought she received an email from Dior, but it is a little suspi
 The same query from last time was used to see if the email was sent from outside the organization
 ## #11
 <img src="https://github.com/esherman95/SEC-250/blob/main/Assignment%20Images/Assignment-1.2%2311.png" alt="Alt Text" width="300" height="250">
-There is a link to a brand offer website in the email. That may be useful later
-In 
+In question 11, there is a link to a brand offer website in the email. That may be useful later
+ 
 ## #12
 <img src="https://github.com/esherman95/SEC-250/blob/main/Assignment%20Images/Assignment-1.2%2312.png" alt="Alt Text" width="300" height="250">
 
