@@ -30,35 +30,43 @@ In question 7, basically the same thing happens, but instead of finding the emai
 ## #8:
 <img src="https://github.com/esherman95/SEC-250/blob/main/Assignment%20Images/Assignment-1.2%238.png" alt="Alt Text" width="600" height="500">
 
-Again in question 7, it is asking for information. In this case it is MFA
+Again in question 8, it is asking for information. In this case it is MFA
 ## #9:
 <img src="https://github.com/esherman95/SEC-250/blob/main/Assignment%20Images/Assignment-1.2%239.png" alt="Alt Text" width="300" height="450">
 
-
+The influencer thought she received an email from Dior, but it is a little suspicious. A KQL query is put out to find the email address the email was sent from.
 ## #10
 <img src="https://github.com/esherman95/SEC-250/blob/main/Assignment%20Images/Assignment-1.2%2310.png" alt="Alt Text" width="576" height="380">
 
+The same query from last time was used to see if the email was sent from outside the organization
 ## #11
 <img src="https://github.com/esherman95/SEC-250/blob/main/Assignment%20Images/Assignment-1.2%2311.png" alt="Alt Text" width="300" height="250">
-
+There is a link to a brand offer website in the email. That may be useful later
+In 
 ## #12
 <img src="https://github.com/esherman95/SEC-250/blob/main/Assignment%20Images/Assignment-1.2%2312.png" alt="Alt Text" width="300" height="250">
 
+In question 12, the top of the query changes to OutBoundNetworkEvents, which means it is looking for things leaving the device. In that data, it is looking for connections to the link.
 ## #13
 <img src="https://github.com/esherman95/SEC-250/blob/main/Assignment%20Images/Assignment-1.2%2313.png" alt="Alt Text" width="300" height="250">
 
+After the influencer clicked the link, she was brought to what looked like a real login page. she then entered her real username.
 ## #14
 <img src="https://github.com/esherman95/SEC-250/blob/main/Assignment%20Images/Assignment-1.2%2314.png" alt="Alt Text" width="300" height="250">
 
+In question 14, the query is again changed to look at PassiveDns, which will connect IP addresses with domains. The answer to the question is the IP of the domain in the link.
 ## #15
 <img src="https://github.com/esherman95/SEC-250/blob/main/Assignment%20Images/Assignment-1.2%2315.png" alt="Alt Text" width="300" height="250">
 
+In question 15, the query is set to look for domains on that IP. There are three of them.
 ## #16
 <img src="https://github.com/esherman95/SEC-250/blob/main/Assignment%20Images/Assignment-1.2%2316.png" alt="Alt Text" width="300" height="250">
 
+In question 16, All we have to do is a reverse image search in google and we can find out where she lives.
 ## #17
 <img src="https://github.com/esherman95/SEC-250/blob/main/Assignment%20Images/Assignment-1.2%2317.png" alt="Alt Text" width="300" height="250">
 
+In question 17, it is learned that people should never re-use passwords because if they do, someone can get into more of their stuff.
 # Takeaways
 ## Markdown
 - Markdown has the ability for images to be displayed, but only in their actual resolution
