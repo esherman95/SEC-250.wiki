@@ -14,11 +14,11 @@ Question 3 was about the influencer getting certain questions on Instagram. The 
 ## #4
 <img src="https://github.com/esherman95/SEC-250/blob/main/Assignment%20Images/Assignment-1.2%234a.png" alt="Alt Text" width="576" height="600">
 
-In question 4, the question asks what security measure helped the attacker not get into the infuencer's phone. It was multi-factor authentication(MFA) because it needed her password or security questions, which are both something she knows, but it also requires a code from her phone, which is something she has. 
+ 
 ## #5
 <img src="https://github.com/esherman95/SEC-250/blob/main/Assignment%20Images/Assignment-1.2%235.png" alt="Alt Text" width="300" height="250">
 
-
+In question 5, the question asks what security measure helped the attacker not get into the infuencer's phone. It was multi-factor authentication(MFA) because it needed her password or security questions, which are both something she knows, but it also requires a code from her phone, which is something she has.
 ## #6: 
 <img src="https://github.com/esherman95/SEC-250/blob/main/Assignment%20Images/Assignment-1.2%236.png" alt="Alt Text" width="300" height="450">
 
@@ -54,3 +54,12 @@ In question 4, the question asks what security measure helped the attacker not g
 
 ## #17
 <img src="https://github.com/esherman95/SEC-250/blob/main/Assignment%20Images/Assignment-1.2%2317.png" alt="Alt Text" width="300" height="250">
+
+# Takeaways
+## Markdown
+- Markdown has the ability for images to be displayed, but only in their actual resolution
+- To use custom resolution images in Markdown, the user must write in the HTML format
+- Dashes followed by a space can be used to get a bulleted list
+
+## From the Assignment
+- OSINT stands for Open Source Intelligence and is the information that is public and does not require any hacking or authentication to aquire
