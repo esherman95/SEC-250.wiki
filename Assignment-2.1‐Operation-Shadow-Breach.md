@@ -85,9 +85,9 @@ The leadership team should face legal consequences if the damage is clearly a pr
 
 ## Commands
 
-* `nmap \[Options\] \[IP/Hostname\]` for scanning ports on a machine  
-* `cat \[File\]` for reading the contents of a file  
-* `cd \[directory\]` for changing directories.
+* `nmap [Options] \[IP/Hostname]` for scanning ports on a machine  
+* `cat [File]` for reading the contents of a file  
+* `cd [directory]` for changing directories.
 
 ## General
 
