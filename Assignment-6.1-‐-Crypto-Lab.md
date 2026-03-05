@@ -1,4 +1,4 @@
-Overview
+# Overview
 
 This lab's goal is to teach more about hashing as well as symmetric and asymmetric encryption.
 
