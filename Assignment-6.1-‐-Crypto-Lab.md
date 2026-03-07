@@ -50,3 +50,8 @@ The public key was then saved as a file
 
 <img src="https://github.com/esherman95/SEC-250/blob/main/Assignment%20Images/Assignment-6.1%2311.png" alt="Deliverable14" width="550"/>
 
+Both people exchanged their keys and text files
+
+<img src="https://github.com/esherman95/SEC-250/blob/main/Assignment%20Images/Assignment-6.1%2312.png" alt="Deliverable14" width="550"/>
+
+It was possible to decrypt the message.
